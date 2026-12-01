@@ -1,11 +1,11 @@
 package emil.javamail.internal.ops
 
 import cats.effect.Sync
-import com.sun.mail.imap._
 import emil._
 import emil.javamail.internal._
 import jakarta.mail.internet.MimeMessage
 import jakarta.mail.search.MessageIDTerm
+import org.eclipse.angus.mail.imap._
 
 object FindMail {
   private val logger = Logger(getClass)

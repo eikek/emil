@@ -1,7 +1,7 @@
 package emil.javamail.internal
 
 import cats.implicits._
-import com.sun.mail.imap.IMAPFolder
+import org.eclipse.angus.mail.imap.IMAPFolder
 import org.log4s.getLogger
 
 sealed trait InternalId {

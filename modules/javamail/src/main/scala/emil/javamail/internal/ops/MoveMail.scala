@@ -3,12 +3,12 @@ package emil.javamail.internal.ops
 import cats.data.Kleisli
 import cats.effect.Sync
 import cats.implicits._
-import com.sun.mail.gimap.{GmailFolder, GmailMessage, GmailStore}
-import com.sun.mail.imap.IMAPFolder
 import emil._
 import emil.javamail.internal._
 import jakarta.mail._
 import jakarta.mail.internet.MimeMessage
+import org.eclipse.angus.mail.gimap.{GmailFolder, GmailMessage, GmailStore}
+import org.eclipse.angus.mail.imap.IMAPFolder
 
 object MoveMail {
   private val logger = Logger(getClass)

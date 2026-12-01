@@ -124,7 +124,7 @@ lazy val javamail = project
     libraryDependencies ++=
       Dependencies.fs2 ++
         Dependencies.fs2io ++
-        Dependencies.javaxMail ++
+        Dependencies.angusMail ++
         Dependencies.loggingApi
   )
   .dependsOn(common % "compile->compile;test->test")
