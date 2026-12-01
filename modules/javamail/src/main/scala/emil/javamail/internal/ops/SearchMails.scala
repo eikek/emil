@@ -1,13 +1,13 @@
 package emil.javamail.internal.ops
 
 import cats.effect.Sync
-import com.sun.mail.gimap.{GmailFolder, GmailMessage, GmailStore}
 import emil._
 import emil.javamail.conv.Conv
 import emil.javamail.internal._
 import jakarta.mail.internet.MimeMessage
 import jakarta.mail.search.SearchTerm
 import jakarta.mail.{Flags, Folder, Transport}
+import org.eclipse.angus.mail.gimap.{GmailFolder, GmailMessage, GmailStore}
 
 object SearchMails {
   private val logger = Logger(getClass)
