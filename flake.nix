@@ -16,7 +16,6 @@
       devshellPkgs = with pkgs; [
         devshell-tools.packages.${system}.sbt17
         metals
-        jekyll
       ];
     in {
       formatter = pkgs.alejandra;

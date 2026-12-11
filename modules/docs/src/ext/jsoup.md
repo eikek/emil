@@ -1,10 +1,4 @@
----
-layout: docs
-title: Jsoup
-permalink: ext/jsoup
----
-
-# {{ page.title }}
+# Jsoup
 
 The module `emil-jsoup` can be used for easier dealing with html
 mails. It is based on the famous [jsoup](https://jsoup.org) library.
@@ -22,7 +16,7 @@ libraryDependencies += "com.github.eikek" %% "emil-jsoup" % "@VERSION@"
 
 This module provides the following:
 
-- A [custom transformation](../doc/building#custom-transformations) to
+- A [custom transformation](../doc/building.md#custom-transformations) to
   the builder dsl to modify the html content in an e-mail. This allows
   to clean the html from unwanted content using a custom whitelist of
   allowed elements. For more information, please refer to the
@@ -51,7 +45,7 @@ val mail: Mail[IO] = MailBuilder.build(
 
 Note the evil `onclick` and the malformed html. A clean content can be
 created using the `BodyClean`
-[transformation](../doc/building#custom-transformations):
+[transformation](../doc/building.md#custom-transformations):
 
 ```scala mdoc
 import emil.jsoup._

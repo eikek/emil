@@ -1,10 +1,4 @@
----
-layout: docs
-title: Doobie Integration
-permalink: ext/doobie
----
-
-# {{ page.title }}
+# Doobie Integration
 
 The module `emil-doobie` provides `Meta` instances for
 [Doobie](https://github.com/tpolecat/doobie).

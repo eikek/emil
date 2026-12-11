@@ -1,10 +1,4 @@
----
-layout: docs
-title: Using Forward Email
-permalink: doc/forwardemail
----
-
-# {{ page.title }}
+# Using Forward Email
 
 [Forward Email](https://forwardemail.net) is a 100% open-source and
 privacy-focused email service. It provides SMTP for sending and IMAP

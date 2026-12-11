@@ -1,10 +1,4 @@
----
-layout: docs
-title: Obtaining Mails
-permalink: doc/reading
----
-
-# {{ page.title }}
+# Obtaining Mails
 
 The `emil.Access` trait defines primitive `MailOp`s for retrieving
 mails and working with folders.

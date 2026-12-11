@@ -1,10 +1,4 @@
----
-layout: docs
-title: Creating Mails
-permalink: doc/building
----
-
-# {{ page.title }}
+# Creating Mails
 
 The `Mail` class in `emil-common` is used to represent an
 e-mail. Using the `MailBuilder` makes creating values more

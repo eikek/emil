@@ -1,10 +1,4 @@
----
-layout: docs
-title: Syntax Utilities
-permalink: doc/syntax
----
-
-# {{ page.title }}
+# Syntax Utilities
 
 The `emil-common` module doesn't provide utilities for parsing mails
 or mail addresses from text. This is provided by the `emil-javamail`

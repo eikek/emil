@@ -1,12 +1,3 @@
----
-layout: home
-position: 1
-section: home
-title: Home
-technologies:
- - first: ["Scala", "E-Mail abstraction for Scala"]
----
-
 # E-Mail for Scala
 
 Emil is a library for dealing with E-Mail in Scala. The api builds on
@@ -46,9 +37,24 @@ Emil is provided for Scala 2.12, 2.13 and 3. Note: from 0.10.0 emil is
 builta against CE3. Also from this version onwards, support for scala3
 has been added.
 
-There are [extension modules](extensions) that offer integration
+There are [extension modules](extensions.md) that offer integration
 with other libraries or additional features based on third-party
 libraries.
+
+## Contents
+
+- [Examples](examples.md)
+- [Documentation](doc.md)
+  - [Using Forward Email](doc/forwardemail.md)
+  - [Concept](doc/concept.md)
+  - [Creating Mails](doc/building.md)
+  - [Obtaining Mails](doc/reading.md)
+  - [Syntax Utilities](doc/syntax.md)
+- [Extension Modules](extensions.md)
+  - [Extract TNEF](ext/tnef.md)
+  - [Doobie Integration](ext/doobie.md)
+  - [Markdown Bodies](ext/markdown.md)
+  - [Jsoup](ext/jsoup.md)
 
 ## License
 

@@ -1,10 +1,4 @@
----
-layout: docs
-title: Extract TNEF files
-permalink: ext/tnef
----
-
-# {{ page.title }}
+# Extract TNEF files
 
 The module `emil-tnef` can be used to extract `winmail.dat`
 ([tnef](https://en.wikipedia.org/wiki/Transport_Neutral_Encapsulation_Format)

@@ -5,7 +5,7 @@ val scala213 = "2.13.18"
 val scala3 = "3.3.9"
 val updateReadme = inputKey[Unit]("Update readme")
 
-addCommandAlias("ci", "; lint; +test; readme/updateReadme ;microsite/mdoc; +publishLocal")
+addCommandAlias("ci", "; lint; +test; readme/updateReadme; docs/mdoc; +publishLocal")
 addCommandAlias(
   "lint",
   "; scalafmtSbtCheck; scalafmtCheckAll; Compile/scalafix --check; Test/scalafix --check"
@@ -46,8 +46,8 @@ val sharedSettings = Seq(
          Nil),
   crossScalaVersions := Seq(scala212, scala213, scala3),
   Compile / console / scalacOptions := Seq(),
-  licenses := Seq("MIT" -> url("http://spdx.org/licenses/MIT")),
-  homepage := Some(url("https://github.com/eikek/emil")),
+  licenses := Seq("MIT" -> uri("http://spdx.org/licenses/MIT")),
+  homepage := Some(uri("https://github.com/eikek/emil")),
   versionScheme := Some("early-semver")
 ) ++ publishSettings
 
@@ -56,7 +56,7 @@ lazy val publishSettings = Seq(
     Developer(
       id = "eikek",
       name = "Eike Kettner",
-      url = url("https://github.com/eikek"),
+      url = uri("https://github.com/eikek"),
       email = ""
     )
   ),
@@ -178,31 +178,22 @@ lazy val jsoup = project
   )
   .dependsOn(common, javamail % "test->compile;test->test")
 
-lazy val microsite = project
-  .in(file("modules/microsite"))
-  .enablePlugins(MicrositesPlugin, MdocPlugin)
+// Generates the markdown documentation in `docs/` from `modules/docs/src`.
+lazy val docs = project
+  .in(file("modules/docs"))
+  .enablePlugins(MdocPlugin)
   .settings(sharedSettings)
   .settings(noPublish)
   .settings(
-    name := "emil-microsite",
-    publishArtifact := false,
+    name := "emil-docs",
     publish / skip := true,
-    micrositeFooterText := Some(
-      s"""
-         |<p>&copy; 2020- <a href="https://github.com/eikek/emil">Emil v${latestRelease.value}</a></p>
-         |""".stripMargin
-    ),
-    micrositeName := "Emil",
-    micrositeDescription := "Emil – E-Mail library for Scala",
-    micrositeFavicons := Seq(microsites.MicrositeFavicon("favicon.png", "35x35")),
-    micrositeBaseUrl := "/emil",
-    micrositeAuthor := "eikek",
-    micrositeGithubOwner := "eikek",
-    micrositeGithubRepo := "emil",
-    micrositeGitterChannel := false,
-    micrositeShareOnSocial := false,
     run / fork := true,
+    // sbt 2 runs `runMain` in the thin client by default, which makes the
+    // mdoc task return before the documents are written
+    Compile / runMain / clientSide := false,
     scalacOptions := Seq(),
+    mdocIn := baseDirectory.value / "src",
+    mdocOut := (LocalRootProject / baseDirectory).value / "docs",
     mdocVariables := Map(
       "VERSION" -> latestRelease.value
     )
@@ -223,6 +214,10 @@ lazy val readme = project
   .settings(
     name := "emil-readme",
     scalacOptions := Seq(),
+    // sbt 2 runs `runMain` in the thin client by default, which makes the
+    // mdoc task return before the readme is written
+    Compile / runMain / clientSide := false,
+    mdocIn := baseDirectory.value / "src",
     mdocVariables := Map(
       "VERSION" -> latestRelease.value
     ),

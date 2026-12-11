@@ -1,10 +1,4 @@
----
-layout: docs
-title: Markdown Bodies
-permalink: ext/markdown
----
-
-# {{ page.title }}
+# Markdown Bodies
 
 The module `emil-markdown` can be used to add markdown mail bodies. It
 provides an extension to the mail builder DSL and converts text via
@@ -23,7 +17,7 @@ libraryDependencies += "com.github.eikek" %% "emil-markdown" % "@VERSION@"
 ## Description
 
 This module provides a [custom
-transformation](../doc/building#custom-transformations) to the builder
+transformation](../doc/building.md#custom-transformations) to the builder
 dsl to create text and html mail-bodies by using markdown.
 
 ```scala

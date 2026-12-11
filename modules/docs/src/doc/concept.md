@@ -1,10 +1,4 @@
----
-layout: docs
-title: Concept
-permalink: doc/concept
----
-
-# {{page.title}}
+# Concept
 
 ## Mail Model
 

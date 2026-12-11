@@ -1,11 +1,4 @@
----
-layout: docs
-position: 3
-title: Documentation
-permalink: doc
----
-
-# {{page.title}}
+# Documentation
 
 Emil consists of multiple modules. The core is `emil-common`. It
 defines the data structures for representing an e-mail and the
@@ -16,3 +9,9 @@ based on the [JavaMail]() library.
 
 There are several extension modules, that provide additional features
 based on third-party libraries.
+
+- [Using Forward Email](doc/forwardemail.md)
+- [Concept](doc/concept.md)
+- [Creating Mails](doc/building.md)
+- [Obtaining Mails](doc/reading.md)
+- [Syntax Utilities](doc/syntax.md)

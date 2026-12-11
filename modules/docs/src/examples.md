@@ -1,11 +1,3 @@
----
-layout: home
-position: 2
-section: home
-title: Examples
-permalink: examples
----
-
 # Examples
 
 First, some imports and setup:
