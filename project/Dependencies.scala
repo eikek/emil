@@ -2,22 +2,23 @@ import sbt._
 
 object Dependencies {
 
-  val doobieVersion = "1.0.0-RC9"
+  val doobieVersion = "1.0.0-RC12"
   val flexmarkVersion = "0.64.8"
-  val fs2Version = "3.13.0"
-  val greenmailVersion = "2.1.16"
-  val h2Version = "2.3.232"
-  val munitVersion = "1.2.0"
+  val fs2Version = "3.16.0"
+  val greenmailVersion = "2.1.17"
+  val h2Version = "2.5.252"
+  val munitVersion = "1.3.6"
+  val munitScalacheckVersion = "1.3.1"
   val angusMailVersion = "2.0.5"
-  val jsoupVersion = "1.22.1"
+  val jsoupVersion = "1.24.1"
   val log4sVersion = "1.10.0"
-  val logbackVersion = "1.5.32"
+  val logbackVersion = "1.6.8"
   val miniTestVersion = "2.9.6"
   val poiVersion = "5.4.1"
 
   val munit = Seq(
     "org.scalameta" %% "munit" % munitVersion,
-    "org.scalameta" %% "munit-scalacheck" % munitVersion
+    "org.scalameta" %% "munit-scalacheck" % munitScalacheckVersion
   )
 
   val fs2 = Seq(
