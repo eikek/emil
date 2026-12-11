@@ -40,7 +40,6 @@ class BodyCleanTest extends FunSuite {
     doc.head.getElementsByAttributeValue("http-equiv", "content-type").remove()
     doc.head.getElementsByAttribute("charset").remove()
     assert(!doc.outerHtml.contains("utf-8"))
-    doc.updateMetaCharsetElement(true)
     doc.charset(StandardCharsets.ISO_8859_1)
     assert(doc.outerHtml.contains("ISO-8859-1"))
   }
