@@ -7,15 +7,24 @@ categories:
   - title: 'Breaking'
     label: 'type: breaking'
   - title: 'New'
-    label: 'type: feature'
+    labels:
+      - 'type: feature'
+      - 'enhancement'
   - title: 'Bug Fixes'
-    label: 'type: bug'
+    labels:
+      - 'type: bug'
+      - 'fix'
+      - 'bug'
   - title: 'Maintenance'
-    label: 'type: maintenance'
+    labels:
+      - 'type: maintenance'
+      - 'chore'
   - title: 'Documentation'
-    label: 'type: docs'
+    labels:
+      - 'type: docs'
   - title: 'Dependency Updates'
-    label: 'type: dependencies'
+    labels:
+      - 'type: dependencies'
 
 version-resolver:
   major:
@@ -31,6 +40,9 @@ version-resolver:
       - 'type: docs'
       - 'type: dependencies'
       - 'type: security'
+      - 'bug'
+      - 'fix'
+  default: patch
 
 exclude-labels:
   - 'skip-changelog'
