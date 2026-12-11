@@ -1,26 +1,22 @@
 name: CI
 on:
   pull_request:
+    branches:
+      - master
 jobs:
   ci-matrix:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      matrix:
-        java: [ 17, 21, 25 ]
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 100
       - name: Fetch tags
         run: git fetch --depth=100 origin +refs/tags/*:refs/tags/*
-      - uses: olafurpg/setup-scala@v14
-        with:
-          java-version: ${{ matrix.java }}
-      - name: Coursier cache
-        uses: coursier/cache-action@v8
+      - uses: cachix/install-nix-action@v32
       - name: sbt ci ${{ github.ref }}
-        run: sbt ci
+        run: nix develop .#ci --command sbt ci
   ci:
     runs-on: ubuntu-latest
     needs: [ci-matrix]
