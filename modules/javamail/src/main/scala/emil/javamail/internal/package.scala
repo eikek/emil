@@ -1,7 +1,7 @@
 package emil.javamail
 
-import com.sun.mail.imap.{IMAPFolder, IMAPStore}
 import jakarta.mail.{Folder, Store, Transport}
+import org.eclipse.angus.mail.imap.{IMAPFolder, IMAPStore}
 
 package object internal {
   type JavaMailConnection =

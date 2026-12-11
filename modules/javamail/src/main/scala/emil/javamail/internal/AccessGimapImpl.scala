@@ -1,10 +1,10 @@
 package emil.javamail.internal
 
 import cats.effect.Sync
-import com.sun.mail.gimap.{GmailFolder, GmailStore}
 import emil.javamail.internal.ops.{MoveMail, SearchMails}
 import emil.{AccessImap, MailHeader, MailOp}
 import jakarta.mail.Transport
+import org.eclipse.angus.mail.gimap.{GmailFolder, GmailStore}
 
 class AccessGimapImpl[F[_]: Sync]
     extends AccessImapImpl[F]

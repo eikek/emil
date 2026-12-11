@@ -5,10 +5,10 @@ object Dependencies {
   val doobieVersion = "1.0.0-RC9"
   val flexmarkVersion = "0.64.8"
   val fs2Version = "3.13.0"
-  val greenmailVersion = "2.0.1"
+  val greenmailVersion = "2.1.16"
   val h2Version = "2.3.232"
   val munitVersion = "1.2.0"
-  val javaxMailVersion = "2.0.1"
+  val angusMailVersion = "2.0.5"
   val jsoupVersion = "1.22.1"
   val log4sVersion = "1.10.0"
   val logbackVersion = "1.5.32"
@@ -44,16 +44,17 @@ object Dependencies {
     "ch.qos.logback" % "logback-classic" % logbackVersion
   )
 
-  val javaxMail = Seq(
-    "com.sun.mail" % "imap" % javaxMailVersion,
-    "com.sun.mail" % "smtp" % javaxMailVersion,
-    "com.sun.mail" % "gimap" % javaxMailVersion
+  // Eclipse Angus, the successor of com.sun.mail
+  val angusMail = Seq(
+    "org.eclipse.angus" % "imap" % angusMailVersion,
+    "org.eclipse.angus" % "smtp" % angusMailVersion,
+    "org.eclipse.angus" % "gimap" % angusMailVersion
   )
 
   val greenmail = Seq(
     ("com.icegreen" % "greenmail" % greenmailVersion).excludeAll(
-      "com.sun.mail" % "javax.mail",
-      "com.sun.mail" % "jakarta.mail",
+      // The split Angus modules above implement it already.
+      "org.eclipse.angus" % "jakarta.mail",
       "junit" % "junit",
       "org.hamcrest" % "hamcrest-core",
       "org.hamcrest" % "hamcrest-all"
