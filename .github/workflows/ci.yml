@@ -16,7 +16,7 @@ jobs:
         run: git fetch --depth=100 origin +refs/tags/*:refs/tags/*
       - uses: cachix/install-nix-action@v32
       - name: sbt ci ${{ github.ref }}
-        run: nix develop .#ci --command sbt ci
+        run: nix develop --command sbt ci
   ci:
     runs-on: ubuntu-latest
     needs: [ci-matrix]
