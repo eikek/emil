@@ -2,7 +2,7 @@ import com.github.sbt.git.SbtGit.GitKeys._
 
 val scala212 = "2.12.21"
 val scala213 = "2.13.18"
-val scala3 = "3.3.7"
+val scala3 = "3.3.9"
 val updateReadme = inputKey[Unit]("Update readme")
 
 addCommandAlias("ci", "; lint; +test; readme/updateReadme ;microsite/mdoc; +publishLocal")
