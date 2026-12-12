@@ -8,7 +8,7 @@ mails. It is based on the famous [jsoup](https://jsoup.org) library.
 With sbt:
 
 ```
-libraryDependencies += "com.github.eikek" %% "emil-jsoup" % "0.20.0"
+libraryDependencies += "com.github.eikek" %% "emil-jsoup" % "0.21.0"
 ```
 
 
@@ -108,7 +108,7 @@ val cleanMail = mail.asBuilder
 //           asString = "<h1>A header</h2><p onclick=\"alert('hi!');\">Hello</p><p>World<p>"
 //         )
 //       ),
-//       f = emil.jsoup.BodyClean$$$Lambda$2630/0x000079fa109d67a0@26c4c203,
+//       f = emil.jsoup.BodyClean$$$Lambda$2628/0x000070479c9d63d0@734660a3,
 //       event = cats.effect.tracing.TracingEvent$StackTrace
 //     )
 //   ),
@@ -151,7 +151,7 @@ val htmlView = HtmlBodyView(
 //       asString = "<h1>A header</h2><p onclick=\"alert('hi!');\">Hello</p><p>World<p>"
 //     )
 //   ),
-//   f = emil.jsoup.HtmlBodyView$$$Lambda$2671/0x000079fa10a053c8@2098d0a0,
+//   f = emil.jsoup.HtmlBodyView$$$Lambda$2669/0x000070479ca053c8@3dc53f53,
 //   event = cats.effect.tracing.TracingEvent$StackTrace
 // )
 ```

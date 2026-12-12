@@ -28,8 +28,8 @@ Write your e-mail related code once and then decide how to execute.
 With [sbt](https://scala-sbt.org), add the dependencies:
 
 ```
-"com.github.eikek" %% "emil-common" % "0.20.0"  // the core library
-"com.github.eikek" %% "emil-javamail" % "0.20.0" // implementation module
+"com.github.eikek" %% "emil-common" % "0.21.0"  // the core library
+"com.github.eikek" %% "emil-javamail" % "0.21.0" // implementation module
 // … optionally, other modules analog
 ```
 
@@ -45,7 +45,6 @@ libraries.
 
 - [Examples](examples.md)
 - [Documentation](doc.md)
-  - [Using Forward Email](doc/forwardemail.md)
   - [Concept](doc/concept.md)
   - [Creating Mails](doc/building.md)
   - [Obtaining Mails](doc/reading.md)
@@ -55,6 +54,8 @@ libraries.
   - [Doobie Integration](ext/doobie.md)
   - [Markdown Bodies](ext/markdown.md)
   - [Jsoup](ext/jsoup.md)
+- Third-Party
+  - [Using Forward Email](doc/forwardemail.md)
 
 ## License
 

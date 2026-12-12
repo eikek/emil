@@ -6,7 +6,7 @@ provide integration into on other libraries.
 To use them, you need to add them to your build. With sbt:
 
 ```
-libraryDependencies += "com.github.eikek" %% "emil-{name}" % "0.20.0"
+libraryDependencies += "com.github.eikek" %% "emil-{name}" % "0.21.0"
 ```
 
 

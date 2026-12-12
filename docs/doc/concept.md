@@ -90,7 +90,7 @@ import emil.javamail._
 import scala.concurrent.ExecutionContext
 
 val myemil = JavaMailEmil[IO]()
-// myemil: Emil[IO] = emil.javamail.JavaMailEmil@3527dc3b
+// myemil: Emil[IO] = emil.javamail.JavaMailEmil@3935b1ff
 val imapConf = MailConfig("imap://devmail:143", "dev", "dev", SSLType.NoEncryption)
 // imapConf: MailConfig = MailConfig(
 //   url = "imap://devmail:143",
@@ -104,7 +104,7 @@ val imapConf = MailConfig("imap://devmail:143", "dev", "dev", SSLType.NoEncrypti
 
 val moveIO = myemil(imapConf).run(moveToTrash(myemil.access))
 // moveIO: IO[Unit] = Uncancelable(
-//   body = cats.effect.IO$$$Lambda$1732/0x000079fa10771b28@45113272,
+//   body = cats.effect.IO$$$Lambda$1732/0x000070479c771b28@45914c5c,
 //   event = cats.effect.tracing.TracingEvent$StackTrace
 // )
 // moveIO.unsafeRunSync()

@@ -10,7 +10,7 @@ body then contains the text and html version.
 With sbt:
 
 ```
-libraryDependencies += "com.github.eikek" %% "emil-markdown" % "0.20.0"
+libraryDependencies += "com.github.eikek" %% "emil-markdown" % "0.21.0"
 ```
 
 

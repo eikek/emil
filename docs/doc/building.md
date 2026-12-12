@@ -77,7 +77,7 @@ existing `Mail` to a `MailBuilder` to change certain parts:
 
 ```scala
 val builder = mail.asBuilder
-// builder: MailBuilder[IO] = emil.builder.MailBuilder@2a8181b0
+// builder: MailBuilder[IO] = emil.builder.MailBuilder@7d1bad8
 val mail2 = builder.
   clearRecipients.
   add(To("me2@test.com")).

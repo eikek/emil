@@ -108,10 +108,10 @@ val mail = MailBuilder.build[IO](
 import emil.javamail.syntax._
 
 val mailStr = mail.serialize.unsafeRunSync()
-// mailStr: String = """Date: Fri, 11 Dec 2026 23:10:42 +0100 (CET)
+// mailStr: String = """Date: Sat, 12 Dec 2026 11:12:44 +0100 (CET)
 // From: test@test.com
 // To: test@test.com
-// Message-ID: <313028826.0.1797027042220@icaria>
+// Message-ID: <128211406.0.1797070364029@icaria>
 // Subject: Hello
 // MIME-Version: 1.0
 // Content-Type: text/html; charset=utf-8
@@ -126,8 +126,8 @@ Deserialize:
 val mail2 = Mail.deserialize[IO](mailStr).unsafeRunSync()
 // mail2: Mail[IO] = Mail(
 //   header = MailHeader(
-//     id = "messageId:<313028826.0.1797027042220@icaria>",
-//     messageId = Some(value = "<313028826.0.1797027042220@icaria>"),
+//     id = "messageId:<128211406.0.1797070364029@icaria>",
+//     messageId = Some(value = "<128211406.0.1797070364029@icaria>"),
 //     folder = None,
 //     recipients = Recipients(
 //       to = List(MailAddress(name = None, address = "test@test.com")),
@@ -137,7 +137,7 @@ val mail2 = Mail.deserialize[IO](mailStr).unsafeRunSync()
 //     sender = None,
 //     from = Some(value = MailAddress(name = None, address = "test@test.com")),
 //     replyTo = None,
-//     originationDate = Some(value = 2026-12-11T22:10:42Z),
+//     originationDate = Some(value = 2026-12-12T10:12:44Z),
 //     subject = "Hello",
 //     received = List(),
 //     flags = Set()
@@ -163,7 +163,7 @@ val mail2 = Mail.deserialize[IO](mailStr).unsafeRunSync()
 //       value = ByteContent(
 //         bytes = Chunk(
 //           bytes = View(
-//             at = scodec.bits.ByteVector$AtArray@5cee018,
+//             at = scodec.bits.ByteVector$AtArray@5215663a,
 //             offset = 0L,
 //             size = 19L
 //           )

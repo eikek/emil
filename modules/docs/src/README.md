@@ -45,7 +45,6 @@ libraries.
 
 - [Examples](examples.md)
 - [Documentation](doc.md)
-  - [Using Forward Email](doc/forwardemail.md)
   - [Concept](doc/concept.md)
   - [Creating Mails](doc/building.md)
   - [Obtaining Mails](doc/reading.md)
@@ -55,6 +54,8 @@ libraries.
   - [Doobie Integration](ext/doobie.md)
   - [Markdown Bodies](ext/markdown.md)
   - [Jsoup](ext/jsoup.md)
+- Third-Party
+  - [Using Forward Email](doc/forwardemail.md)
 
 ## License
 

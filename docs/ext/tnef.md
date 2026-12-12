@@ -9,7 +9,7 @@ files) that may occur as attachments.
 With sbt:
 
 ```
-libraryDependencies += "com.github.eikek" %% "emil-tnef" % "0.20.0"
+libraryDependencies += "com.github.eikek" %% "emil-tnef" % "0.21.0"
 ```
 
 

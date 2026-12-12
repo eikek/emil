@@ -8,7 +8,7 @@ The module `emil-doobie` provides `Meta` instances for
 With sbt:
 
 ```
-libraryDependencies += "com.github.eikek" %% "emil-doobie" % "0.20.0"
+libraryDependencies += "com.github.eikek" %% "emil-doobie" % "0.21.0"
 ```
 
 
@@ -61,7 +61,7 @@ val insertRecord = sql"""
 """.update.run
 // insertRecord: <none>.<root>.doobie.free.connection.ConnectionIO[Int] = Suspend(
 //   a = Uncancelable(
-//     body = cats.effect.kernel.MonadCancel$$Lambda$2622/0x000079fa109cfbc8@6116fe2
+//     body = cats.effect.kernel.MonadCancel$$Lambda$2620/0x000070479c9cf838@28f05952
 //   )
 // )
 ```

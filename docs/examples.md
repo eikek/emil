@@ -87,7 +87,7 @@ necessary and a concrete emil:
 
 ```scala
 val myemil = JavaMailEmil[IO]()
-// myemil: Emil[IO] = emil.javamail.JavaMailEmil@5afea4fd
+// myemil: Emil[IO] = emil.javamail.JavaMailEmil@2fefdc05
 val smtpConf = MailConfig("smtp://devmail:25", "dev", "dev", SSLType.NoEncryption)
 // smtpConf: MailConfig = MailConfig(
 //   url = "smtp://devmail:25",
@@ -105,7 +105,7 @@ Finally, create a program that sends the mail:
 ```scala
 val sendIO = myemil(smtpConf).send(mail)
 // sendIO: IO[cats.data.NonEmptyList[String]] = Uncancelable(
-//   body = cats.effect.IO$$$Lambda$1732/0x000079fa10771b28@6d5d4946,
+//   body = cats.effect.IO$$$Lambda$1732/0x000070479c771b28@6611baf0,
 //   event = cats.effect.tracing.TracingEvent$StackTrace
 // )
 ```
@@ -133,7 +133,7 @@ Then run an operation from the `email.access` interface:
 ```scala
 val readIO = myemil(imapConf).run(myemil.access.getInbox)
 // readIO: IO[MailFolder] = Uncancelable(
-//   body = cats.effect.IO$$$Lambda$1732/0x000079fa10771b28@6bee7fb5,
+//   body = cats.effect.IO$$$Lambda$1732/0x000070479c771b28@1e0af32a,
 //   event = cats.effect.tracing.TracingEvent$StackTrace
 // )
 ```

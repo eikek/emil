@@ -10,8 +10,8 @@ based on the [JavaMail]() library.
 There are several extension modules, that provide additional features
 based on third-party libraries.
 
-- [Using Forward Email](doc/forwardemail.md)
 - [Concept](doc/concept.md)
 - [Creating Mails](doc/building.md)
 - [Obtaining Mails](doc/reading.md)
 - [Syntax Utilities](doc/syntax.md)
+- [Using Forward Email](doc/forwardemail.md)

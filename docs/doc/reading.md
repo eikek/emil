@@ -19,7 +19,7 @@ val q = (ReceivedDate >= Instant.now.minusSeconds(60)) && (Subject =*= "test") &
 // q: And = And(
 //   qs = List(
 //     Not(c = Flagged),
-//     ReceivedDate(date = 2026-12-11T22:09:41.886163Z, rel = Ge),
+//     ReceivedDate(date = 2026-12-12T10:11:43.684770892Z, rel = Ge),
 //     Subject(text = "test")
 //   )
 // )
